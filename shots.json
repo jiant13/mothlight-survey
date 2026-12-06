@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-lantern.jpg", "query": "?shot=lantern" },
+  { "name": "3-surface.jpg", "query": "?shot=surface" },
+  { "name": "4-chart.jpg", "query": "?shot=chart" }
+]

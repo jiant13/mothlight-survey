@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mothlight: Survey of the Quiet Reach</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #04060d; overflow: hidden; }
+    body { display: grid; place-items: center; }
+    #view { display: block; background: #04060d; cursor: crosshair; image-rendering: auto; }
+    #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  </style>
+</head>
+<body>
+  <canvas id="view" width="1280" height="800" aria-label="Mothlight, a space survey game"></canvas>
+  <p id="status" aria-live="polite"></p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
